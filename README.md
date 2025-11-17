@@ -1,28 +1,29 @@
-<!-- HEADER WITH IMAGE -->
+
 <p align="center">
-  <img width="1536" height="1024" alt="742512a7-dfee-421a-8451-cc3f932e15d1" src="https://github.com/user-attachments/assets/56a42921-4c3a-4abf-820c-10a1d38266ca" />
+  <img src="https://github.com/user-attachments/assets/56a42921-4c3a-4abf-820c-10a1d38266ca" width="160" style="border-radius: 50%;"/>
 </p>
 
-<!-- ANIMATED TYPING INTRO -->
-<h1 align="center">Hi, I'm <strong>Dijar Hashani</strong> </h1>
+
+<h1 align="center">Hi, I'm <strong>Dijar Hashani</strong> 👋</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=24&color=0AFFEF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Software+Engineer;PHP+%7C+React+%7C+Flutter+%7C+SQL;Turning+Ideas+Into+Secure%2C+Scalable+Systems;Always+Learning+Always+Building">
+  <img src="https://readme-typing-svg.herokuapp.com?size=24&color=00E5FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Software+Engineer;PHP+%7C+JavaScript+%7C+Flutter+%7C+React;Turning+Ideas+Into+Secure%2C+Scalable+Systems;Always+Learning+Always+Building">
 </p>
 
 ---
 
 #  About Me
-I am a **Full Stack Developer** passionate about building scalable, secure, and user-friendly digital products.  
-I specialize in **Web Development + Mobile Apps**, and I love transforming ideas into real production systems.
+I am a **Full Stack Developer** focused on building clean, secure, scalable applications.  
+I specialize in **backend logic, full-stack systems, custom CMS platforms, APIs, dashboards, and mobile apps**.
 
--  I build **custom CMS systems**, **APIs**, **dashboards**, and **full applications**  
--  I turn complex problems into simple, elegant solutions  
--  I adapt fast, learn fast, and ship high-quality code  
--  Top **0.1% gifted** (ATOMI Institute — IQ 99.9 percentile)  
+-  I build full platforms from scratch  
+-  I develop web apps, mobile apps, and REST APIs  
+-  Identified as **Top 0.1% gifted** (IQ 99.9 percentile) – ATOMI Institute  
+-  Former developer at **Adding Sàrl (2019–2023)**  
+-  Passion for problem solving, clean code, and modern architectures  
 
 ---
 
-# 🛠️ Tech Stack
+#  Tech Stack
 
 ## **Frontend**
 <p>
@@ -53,33 +54,33 @@ I specialize in **Web Development + Mobile Apps**, and I love transforming ideas
 
 #  Featured Projects
 
-##  HRBee CMS
-A custom HR training platform with authentication, course tools, dashboards, and a secure backend.  
+##  HRBee CMS (Public)
+Custom HR training platform with authentication, dashboards, and secure content tools.  
 **Tech:** PHP, MySQL, JavaScript  
-🔗 Repo: *add link*  
-🔗 Live Demo: *optional*
+ **Repo:** https://github.com/dijarhashani/hrbee-cms  
 
 ---
 
-##  AlRise – Diaspora Mapping App  
-Interactive web application using **React + Leaflet + PHP** for mapping diaspora profiles.  
-🔗 Repo: *add link*
+##  AlRise – Diaspora Mapping Platform (Closed-source)
+Enterprise project built using **React, Leaflet, PHP, MySQL** for real-time diaspora mapping.  
+ **Live Website:** https://alrise.al  
+ Code is private due to client confidentiality.
 
 ---
 
-##  Loyal App (Flutter)  
-QR-based loyalty rewards system for users and businesses.  
-🔗 Repo: *add link*
+##  Loyal App – QR Rewards System (Closed-source)
+A Flutter-based mobile rewards platform with QR scanning, merchant dashboards, and user points.  
+ Code is private due to company policies.
 
 ---
 
 ##  Portfolio Website  
-Your personal developer portfolio.  
-🔗 Portfolio: *ADD LINK HERE*
+Your complete portfolio with projects, screenshots, and documentation.  
+ **Portfolio:** https://drive.google.com/drive/folders/1EGSHkiCybZ32KkcJi547LS8e-JIeJgVE?usp=sharing  
 
 ---
 
-#  GitHub Stats
+# GitHub Stats
 
 <p align="center">
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=dijarhashani&show_icons=true&theme=tokyonight" />
@@ -93,9 +94,9 @@ Your personal developer portfolio.
 ---
 
 #  Achievements
--  **Top 0.1% gifted student** — ATOMI Institute  
+-  Top 0.1% gifted (ATOMI Institute)  
 -  Software Developer @ Adding Sàrl (2019–2023)  
--  Created **HRBee CMS**, **AlRise platform**, **Loyal App**  
+-  Built full systems: HRBee CMS, AlRise, Loyal App  
 -  CIT Student @ **RIT Kosovo**
 
 ---
@@ -119,4 +120,3 @@ Your personal developer portfolio.
   <a href="mailto:dijarhashani@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" /></a>
 </p>
 
----
