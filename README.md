@@ -1,6 +1,6 @@
 <!-- HEADER WITH IMAGE -->
 <p align="center">
-  <img src="YOUR_IMAGE_URL_HERE" width="150" style="border-radius: 50%;"/>
+  <img width="1536" height="1024" alt="742512a7-dfee-421a-8451-cc3f932e15d1" src="https://github.com/user-attachments/assets/56a42921-4c3a-4abf-820c-10a1d38266ca" />
 </p>
 
 <!-- ANIMATED TYPING INTRO -->
